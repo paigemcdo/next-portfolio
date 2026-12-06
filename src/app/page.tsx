@@ -45,10 +45,10 @@ export default function Home() {
               <span className="block text-violet-600 animate-pulse text-4xl">Take a seat, stay awhile!</span>
             </h2>
             <p className="text-lg text-gray-600 dark:text-gray-300">
-              Hello! I&apos;m a Computer Engineering student at the University of Toronto with a love for building… well, just about everything.
+              Hello! I&apos;m a Electrical and Computer Engineering student at the University of Toronto with a love for building… well, just about everything.
               From low-level embedded systems to fullstack web applications, I&apos;m always chasing that “aha” moment where everything clicks
               into place. When it comes to engineering I&apos;m drawn to both the creative and technical sides of it, and I find the most fun
-              happens at the intersection of code, hardware, and design. At the root of it all is a strong desire to grow and learn, as
+              happens at the intersection of code, hardware, and design. At the root of it all is a strong desire to grow and learn; as
               both an engineer and a person. 
             </p>
             <div className="flex gap-4">
@@ -139,6 +139,16 @@ export default function Home() {
           </motion.h2>
           <div className="grid grid-cols-1 gap-16">
             {[
+              {
+                title: "Thinking Out Loud • Biofeedback Audio System",
+                date: "November 2026",
+                description: "An experimental biofeedback system that combines webcam-based pulse estimation and visible facial-expression classification with Muse EEG band-power data to drive a real-time audio synthesizer. A live dashboard displays heart rate, EEG bands, and expression estimates, with an optional Teensy controller that reacts to expression changes.",
+                tech: ["Python", "JavaScript", "Muse EEG", "Signal Processing", "Real-Time Audio"],
+                image: "/thinkingOutLoud.svg",
+                video: null,
+                demo: "https://github.com/paigemcdo/Thinking-Out-Loud",
+                //icon: ""
+              },
               {
                 title: "Inventory System • Fullstack App",
                 date: "June 2025",
