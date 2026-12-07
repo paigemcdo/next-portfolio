@@ -335,7 +335,7 @@ export default function Home() {
             className="text-lg text-gray-600 dark:text-gray-300"
             {...fadeInUp}
           >
-            Looking for 4-16 month internship opportunities starting in Summer 2025!
+            Looking for full-time opportunities starting in Summer 2027!
           </motion.p>
           <motion.div 
             className="flex justify-center gap-6"
@@ -347,12 +347,12 @@ export default function Home() {
             >
               Email Me
             </a>
-            <a
-              href="tel:+16048496248"
+            {/* <a
+              href="tel:+phone_number"
               className="px-6 py-3 border border-violet-600 text-violet-600 rounded-full hover:bg-violet-50 dark:hover:bg-violet-900/20 transition-colors"
             >
               Call Me
-            </a>
+            </a> */}
           </motion.div>
         </motion.section>
       </main>
