@@ -144,8 +144,8 @@ export default function Home() {
                 date: "November 2026",
                 description: "An experimental biofeedback system that combines webcam-based pulse estimation and visible facial-expression classification with Muse EEG band-power data to drive a real-time audio synthesizer. A live dashboard displays heart rate, EEG bands, and expression estimates, with an optional Teensy controller that reacts to expression changes.",
                 tech: ["Python", "JavaScript", "Muse EEG", "Signal Processing", "Real-Time Audio"],
-                image: "/thinkingOutLoud.svg",
-                video: null,
+                image: "/thinkingOutLoud.png",
+                video: "/thinkingOutLoudDemo.mp4",
                 demo: "https://github.com/paigemcdo/Thinking-Out-Loud",
                 //icon: ""
               },
